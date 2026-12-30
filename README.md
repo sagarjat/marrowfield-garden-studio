@@ -49,7 +49,10 @@ A project site is served from a subfolder: `https://<user>.github.io/<repository
 
 1. In `site.config.json`, set `"basePath": "/<repository>/"`, matching the repository name including capitals. For a custom domain or a `<user>.github.io` repository, keep `"/"`.
 2. Run `node build.js`, then `node serve.js` to preview under the same subfolder.
-3. Publish the **contents of `site/`**. Pages' "deploy from a branch" option only offers the repository root or `/docs`, so either use a GitHub Actions Pages workflow that uploads `site/`, or copy its contents to the publishing location. No workflow is included here.
+3. Replace `docs/` with a fresh copy of `site/`. The build does **not** update `docs/`, so do this after every build. In Git Bash, macOS or Linux: `rm -rf docs && cp -r site docs`. Or delete `docs/` and copy the `site` folder in your file manager, naming the copy `docs`.
+4. Commit and push, then in the repository's **Settings > Pages** choose **Deploy from a branch**, branch `main`, folder `/docs`.
+
+This project is currently set to `"/marrowfield-garden-studio/"`.
 
 Only the "Page not found" page depends on `basePath`; other links are relative. The published site would be publicly visible, and the form there is still a demo.
 

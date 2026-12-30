@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Demo safeguard: the browser refuses any form submission. See README before adding a real form. -->
+  <meta http-equiv="Content-Security-Policy" content="form-action 'none'">
+  <meta name="robots" content="noindex">
+  <title>Contact | Marrowfield Garden Studio</title>
+  <meta name="description" content="Demonstration contact form for Marrowfield Garden Studio. It does not send messages.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <p class="demo-banner">Sample website: Marrowfield Garden Studio is a fictional business. All details are placeholders.</p>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="index.html">
+        <img src="assets/favicon.svg" alt="" width="36" height="36">
+        <span>Marrowfield<small>Garden Studio</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Menu</button>
+      <nav id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+<section class="page-head">
+  <div class="wrap">
+    <h1>Contact</h1>
+    <p class="lead">Try the enquiry form, or see where real contact details would go.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap contact-grid">
+    <div>
+      <h2>Enquiry form (demo)</h2>
+      <p class="notice" id="demo-note"><strong>This form does not send anything.</strong> It checks your entries and shows a preview in this page. Nothing is transmitted or saved. Please do not enter real personal information.</p>
+      <noscript><p class="notice">The demo form needs JavaScript. It is switched off here.</p></noscript>
+
+      <div id="error-summary" class="error-summary" tabindex="-1" hidden>
+        <h3>Please fix the following</h3>
+        <ul></ul>
+      </div>
+
+      <form id="contact-form" aria-describedby="demo-note">
+        <p class="hint">Fields are required unless marked optional.</p>
+
+        <div class="field">
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" autocomplete="name" maxlength="80" required>
+          <p class="error" id="name-error" hidden></p>
+        </div>
+        <div class="field">
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" autocomplete="email" maxlength="120" required>
+          <p class="error" id="email-error" hidden></p>
+        </div>
+        <div class="field">
+          <label for="phone">Phone (optional)</label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="30">
+        </div>
+        <div class="field">
+          <label for="service">Service of interest</label>
+          <select id="service" name="service" required>
+            <option value="">Choose one</option>
+            <option>Design plan</option>
+            <option>Planting day</option>
+            <option>Seasonal care</option>
+            <option>Not sure yet</option>
+          </select>
+          <p class="error" id="service-error" hidden></p>
+        </div>
+        <div class="field">
+          <label for="message">About your space</label>
+          <p class="hint" id="message-hint">Write at least 10 characters.</p>
+          <textarea id="message" name="message" rows="5" maxlength="1500" aria-describedby="message-hint" required></textarea>
+          <p class="error" id="message-error" hidden></p>
+        </div>
+
+        <button class="button" type="submit" disabled>Preview message (nothing is sent)</button>
+      </form>
+
+      <div id="result" class="result" tabindex="-1" hidden>
+        <h3>Demo complete: your message was not sent</h3>
+        <p>This is what you entered. It has not left this page.</p>
+        <dl></dl>
+        <button class="button button-outline" type="button" id="reset-form">Clear and start again</button>
+      </div>
+    </div>
+
+    <aside class="card">
+      <h2>Placeholder details</h2>
+      <dl>
+        <dt>Email</dt><dd><a href="mailto:hello@example.com">hello@example.com</a></dd>
+        <dt>Phone</dt><dd><a href="tel:+15550100142">(555) 010-0142</a></dd>
+        <dt>Address</dt><dd>12 Placeholder Lane, Sampletown, ST 00000</dd>
+        <dt>Hours</dt><dd>Monday to Friday, 8:00 to 17:00</dd>
+        <dt>Area</dt><dd>Sampletown and nearby (fictional)</dd>
+      </dl>
+    </aside>
+  </div>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <p class="footer-name">Marrowfield Garden Studio</p>
+        <p>Small-garden design and care. A fictional business created for demonstration.</p>
+      </div>
+      <div>
+        <p class="footer-heading">Placeholder contact</p>
+        <p><a href="mailto:hello@example.com">hello@example.com</a><br><a href="tel:+15550100142">(555) 010-0142</a><br>12 Placeholder Lane, Sampletown, ST 00000</p>
+      </div>
+      <div>
+        <p class="footer-heading">More</p>
+        <p><a href="contact.html">Contact form (demo)</a><br><a href="privacy.html">Privacy notes</a></p>
+      </div>
+    </div>
+    <p class="wrap copyright">&copy; 2026 Marrowfield Garden Studio (sample site)</p>
+  </footer>
+</body>
+</html>
