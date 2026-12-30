@@ -1,0 +1,14 @@
+{
+  "businessName": "Marrowfield Garden Studio",
+  "shortName": "Marrowfield",
+  "brandSubtitle": "Garden Studio",
+  "tagline": "Small-garden design and care",
+  "email": "hello@example.com",
+  "phoneDisplay": "(555) 010-0142",
+  "phoneLink": "+15550100142",
+  "addressLine": "12 Placeholder Lane, Sampletown, ST 00000",
+  "serviceArea": "Sampletown and nearby (fictional)",
+  "hours": "Monday to Friday, 8:00 to 17:00",
+  "year": "2026",
+  "basePath": "/"
+}
